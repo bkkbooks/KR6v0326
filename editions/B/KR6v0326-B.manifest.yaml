@@ -20,133 +20,61 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0326_000-B.yaml, hash: 'sha256:5da0218e380eb1f76fd5a2afcb4837da66071da4284d4cbcbdd58b5245b25394'}
-  - {seq: 2, filename: KR6v0326_002-B.yaml, hash: 'sha256:80e3ed7e954883e3901af4fe48255013809436f21dd1a0bdeee285ea6433dd38'}
-  - {seq: 3, filename: KR6v0326_003-B.yaml, hash: 'sha256:4a2faa86c7fcc3912dc41649895a2b9b16f9aabe677b8bd57d75b708afa8ad22'}
-  - {seq: 2, filename: KR6v0326_002-B.yaml, hash: 'sha256:0caea5f3773c74acc41fa0f7c3dcf80a0c50b501223d28f333d74697c65a355e'}
+  - {seq: 2, filename: KR6v0326_002-B.yaml, hash: 'sha256:d673a8b4c654849b1f3ffe2204a9d839dea3e1ca196d41f89425b3e2307b017c'}
+  - {seq: 3, filename: KR6v0326_003-B.yaml, hash: 'sha256:eff2161896a7988c50a58b0d09d0cdc89df6d4608cb89bedd3f22557eb1ee661'}
+  - {seq: 4, filename: KR6v0326_004-B.yaml, hash: 'sha256:f68863d96e8b8159fd5934ae50baaf5aa5cb33f1b77d8d592ec4df0cddcd0b09'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0326_000-B.markers.yaml, hash: 'sha256:eb994f62c9b61e44753cd4bbb510f89faf56139deb4af52b0d8148140ad0676f'}
-  - {seq: 2, role: markers, filename: assets/KR6v0326_002-B.markers.yaml, hash: 'sha256:ec8954f2a1a1b3aa4ca3e6019592058e595640539077d123872ba4c85a8b2a3a'}
-  - {seq: 3, role: markers, filename: assets/KR6v0326_003-B.markers.yaml, hash: 'sha256:c41cc9ec9fa12fc2fa52b8616a0a6ce16e34a27e74cc732308e0e9f3de88131f'}
-  - {seq: 2, role: markers, filename: assets/KR6v0326_002-B.markers.yaml, hash: 'sha256:ec8954f2a1a1b3aa4ca3e6019592058e595640539077d123872ba4c85a8b2a3a'}
+  - {seq: 0, role: markers, filename: assets/KR6v0326_000-B.markers.yaml, hash: 'sha256:762601fffdf093ae9c5e16455b9e13629067b6efcbbb94f1df141c4eb918da85'}
+  - {seq: 2, role: markers, filename: assets/KR6v0326_002-B.markers.yaml, hash: 'sha256:bacaaccfba412aca405639312c2f98fed00ee04ff833c79f2035c05e2a1425c5'}
+  - {seq: 3, role: markers, filename: assets/KR6v0326_003-B.markers.yaml, hash: 'sha256:7ea3f4cafb5a78baafc3eb05771a67cab4883268e18c4df6835397c9b3302f34'}
+  - {seq: 4, role: markers, filename: assets/KR6v0326_004-B.markers.yaml, hash: 'sha256:64d45e5288daf33f20543a668d487982ddc4d34465a0cbd895387951e1eba811'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_1a-juan-start
-    span:
-    - body
-    - 0
-    - 5349
+- ref: {seq: 2, marker_id: KR6v0326_B_1a-juan-start, span: [body, 0, 5349]}
   label: 瑜伽師地論戒品纂釋卷首
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_1a-mulu-1
-    span:
-    - body
-    - 7
-    - 7
+- ref: {seq: 2, marker_id: KR6v0326_B_1a-mulu-1, span: [body, 7, 7]}
   label: 緒言
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6v0326_B_1b-juan-start
-    span:
-    - body
-    - 0
-    - 33739
+- ref: {seq: 3, marker_id: KR6v0326_B_1b-juan-start, span: [body, 0, 33739]}
   label: 瑜伽師地論本地分中菩薩地初持瑜伽處戒品纂釋卷上
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6v0326_B_1b-mulu-1
-    span:
-    - body
-    - 7
-    - 7
+- ref: {seq: 3, marker_id: KR6v0326_B_1b-mulu-1, span: [body, 7, 7]}
   label: 一、釋嗢柁南所攝
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6v0326_B_1b-mulu-2
-    span:
-    - body
-    - 528
-    - 528
+- ref: {seq: 3, marker_id: KR6v0326_B_1b-mulu-2, span: [body, 528, 528]}
   label: 二、釋嗢柁南中事義
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6v0326_B_1b-mulu-3
-    span:
-    - body
-    - 528
-    - 528
+- ref: {seq: 3, marker_id: KR6v0326_B_1b-mulu-3, span: [body, 528, 528]}
   label: 一、略詮自性戒
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6v0326_B_1b-mulu-4
-    span:
-    - body
-    - 2839
-    - 2839
+  level: 2
+- ref: {seq: 3, marker_id: KR6v0326_B_1b-mulu-4, span: [body, 2839, 2839]}
   label: 二、廣釋一切戒
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_002-juan-start
-    span:
-    - body
-    - 0
-    - 50096
+  level: 2
+- ref: {seq: 4, marker_id: KR6v0326_B_002-juan-start, span: [body, 0, 50096]}
   label: 瑜伽師地論本地分中菩薩地初持瑜伽處戒品纂釋卷下
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_002-mulu-1
-    span:
-    - body
-    - 41774
-    - 41774
+- ref: {seq: 4, marker_id: KR6v0326_B_002-mulu-1, span: [body, 41774, 41774]}
   label: 三、分釋一切戒中所分出戒
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_002-mulu-2
-    span:
-    - body
-    - 48474
-    - 48474
+  level: 2
+- ref: {seq: 4, marker_id: KR6v0326_B_002-mulu-2, span: [body, 48474, 48474]}
   label: 四、釋戒勝利
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_002-mulu-3
-    span:
-    - body
-    - 49295
-    - 49295
+  level: 2
+- ref: {seq: 4, marker_id: KR6v0326_B_002-mulu-3, span: [body, 49295, 49295]}
   label: 五、釋戒所攝
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6v0326_B_002-mulu-4
-    span:
-    - body
-    - 49389
-    - 49389
+  level: 2
+- ref: {seq: 4, marker_id: KR6v0326_B_002-mulu-4, span: [body, 49389, 49389]}
   label: 六、釋戒所作
   type: mulu
-  level: 1
-hash: sha256:755b6f35bce04ec22833a724f4a2a9b974bc9dd683617606c83a9b3b252dccca
+  level: 2
+hash: sha256:38c18ad91ab3ba5771827933a57c322648dbe6ccca920690418914dbf0386450

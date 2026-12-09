@@ -8,10 +8,10 @@ body:
   hash: sha256:a854e0147e2c8c019a45bb85c0eed840c50a6ff6478321b1f02dc677782ace1a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽師地論本地分中菩薩地初持瑜伽處戒品纂釋卷上, id: KR6v0326_B_1b-juan-start, juan_n: 1b, jhead: 瑜伽師地論本地分中菩薩地初持瑜伽處戒品纂釋卷上}
-  - {type: 其他, offset: 7, content: 一、釋嗢柁南所攝, id: KR6v0326_B_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 528, content: 二、釋嗢柁南中事義, id: KR6v0326_B_1b-mulu-2, level: '1'}
-  - {type: 其他, offset: 528, content: 一、略詮自性戒, id: KR6v0326_B_1b-mulu-3, level: '2'}
-  - {type: 其他, offset: 2839, content: 二、廣釋一切戒, id: KR6v0326_B_1b-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7, content: 一、釋嗢柁南所攝, id: KR6v0326_B_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 528, content: 二、釋嗢柁南中事義, id: KR6v0326_B_1b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 528, content: 一、略詮自性戒, id: KR6v0326_B_1b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2839, content: 二、廣釋一切戒, id: KR6v0326_B_1b-mulu-4, level: '2', mulu_type: 其他}
 metadata:
   title: 瑜伽師地論戒品纂釋
   edition:
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B08/B08n0027.xml
     old_id: B08n0027
-hash: sha256:4a2faa86c7fcc3912dc41649895a2b9b16f9aabe677b8bd57d75b708afa8ad22
+hash: sha256:eff2161896a7988c50a58b0d09d0cdc89df6d4608cb89bedd3f22557eb1ee661
